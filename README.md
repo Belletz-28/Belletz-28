@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://github.com/CBM-Solutions"><img src="https://img.shields.io/badge/FOUNDER-CBM--SOLUTIONS-ffc400?style=for-the-badge&labelColor=17150f&logo=github&logoColor=ffc400" alt="Founder at CBM-Solutions"/></a>
-  <a href="mailto:hello@buildwithbelletz.com"><img src="https://img.shields.io/badge/MAIL-0XDEV28-f2eee5?style=for-the-badge&labelColor=17150f&logo=protonmail&logoColor=ffc400" alt="Email 0XDev28@protonmail.com"/></a>
+  <a href="mailto:hello@buildwithbelletz.com"><img src="https://img.shields.io/badge/MAIL-0XDEV28-f2eee5?style=for-the-badge&labelColor=17150f&logo=protonmail&logoColor=ffc400" alt="Email hello@buildwithbelletz.com"/></a>
 </p>
 
 <sub><code>TAV. 01</code> ──────────── <code>01 / 06</code></sub>
